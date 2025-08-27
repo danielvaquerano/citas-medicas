@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/citas-medicas/static/css/main.64f8e45f.css",
+    "main.js": "/citas-medicas/static/js/main.b2419536.js",
+    "static/js/453.dcfbc869.chunk.js": "/citas-medicas/static/js/453.dcfbc869.chunk.js",
+    "index.html": "/citas-medicas/index.html",
+    "main.64f8e45f.css.map": "/citas-medicas/static/css/main.64f8e45f.css.map",
+    "main.b2419536.js.map": "/citas-medicas/static/js/main.b2419536.js.map",
+    "453.dcfbc869.chunk.js.map": "/citas-medicas/static/js/453.dcfbc869.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.64f8e45f.css",
+    "static/js/main.b2419536.js"
+  ]
+}
